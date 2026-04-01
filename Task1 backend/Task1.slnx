@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Task.persistency/Task1.persistence.csproj" />
+  <Project Path="Task1.core/Task1.core.csproj" />
+  <Project Path="Task1.service/Task1.service.csproj" />
+  <Project Path="Task1/Task1.csproj" />
+</Solution>
